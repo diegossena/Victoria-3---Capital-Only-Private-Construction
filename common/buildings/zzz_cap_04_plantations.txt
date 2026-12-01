@@ -1,3 +1,12 @@
 ﻿INJECT:building_dye_plantation = {
+	can_build_government = { cap_banned = yes }
+	can_build_private = { cap_banned = yes }
+}
+INJECT:building_coffee_plantation = {
+	can_build_government = { cap_banned = yes }
+	can_build_private = { cap_banned = yes }
+}
+INJECT:building_tea_plantation = {
+	can_build_government = { cap_banned = yes }
 	can_build_private = { cap_banned = yes }
 }

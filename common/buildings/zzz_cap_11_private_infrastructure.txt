@@ -1,6 +1,5 @@
 ﻿INJECT:building_port = {
-	can_build_government = { cap_banned = true	}
-	can_build_private = { cap_banned = true	}
+	can_build_private = { cap_capital_only = true	}
 }
 
 INJECT:building_trade_center = {
